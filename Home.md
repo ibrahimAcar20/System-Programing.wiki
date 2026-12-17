@@ -22,7 +22,7 @@ Aşağıdaki sırayı izleyin. 00942 numarası zaten kayıtlıysa tüm örnekler
 
 - [Yerel imaj kontrolü](Yayin-imaji)
 - [Yetkili yayın adımları](Yayin-sureci)
-- [Doğrulanmış CI çalışması](https://github.com/ibrahimAcar20/System-Programing/actions/runs/49859891770)
-- [Kaynak sürümü](https://github.com/ibrahimAcar20/System-Programing/tree/e5f6841)
+- [Doğrulanmış CI çalışması](https://github.com/ibrahimAcar20/System-Programing/actions/runs/50114598155)
+- [Kaynak sürümü](https://github.com/ibrahimAcar20/System-Programing/tree/v1.0)
 
-[Haftalık ilerleme ve güncel geliştirme dalı](Haftalik-ilerleme)
+[Haftalık ilerleme ve v1.0 sürüm notu](Haftalik-ilerleme)
