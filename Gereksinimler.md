@@ -10,11 +10,9 @@ Bu sürümü içeren dalı açın. Proje kökünde `CMakeLists.txt`, `Dockerfile
 docker version
 ./scripts/start.sh
 ./scripts/status.sh
-./scripts/sis.sh build
-./scripts/sis.sh init
 ./scripts/sis.sh list
 ```
 
-`docker version` çıktısında sunucu bilgisi görünmelidir. Durum kontrolünde iki container için `running` ve PostgreSQL için `accepting connections` beklenir. Başlatma betiği veritabanının hazır olmasını bekler ve SQL sorgusuyla bağlantıyı doğrular. `init` mevcut tabloyu korur.
+`docker version` çıktısında sunucu bilgisi görünmelidir. Durum kontrolünde iki container için `running` ve PostgreSQL için `accepting connections` beklenir. Başlatma betiği veritabanının hazır olmasını bekler ve SQL sorgusuyla bağlantıyı doğrular. Başlatma sırasında uygulama derlenir ve `init` eski kayıtları korur. Eksik soyad ve e-posta alanları güncellenene kadar boş görünür.
 
 [Wiki ana sayfası](Home)

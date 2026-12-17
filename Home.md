@@ -1,6 +1,6 @@
 # SIS — Öğrenci Bilgi Sistemi
 
-C++17 komut satırı uygulaması öğrenci numarasını, adı ve bölümü PostgreSQL'de saklar. Geliştirme ortamında sis-app ve sis-db ayrı container'larda çalışır. Birbirlerine sis-net ağı üzerinden ulaşırlar. Veriler sis-data volume'unda tutulur.
+C++17 komut satırı uygulaması öğrenci numarasını, adı, soyadı, bölümü ve e-postayı PostgreSQL'de saklar. Geliştirme ortamında sis-app ve sis-db ayrı container'larda çalışır. Birbirlerine sis-net ağı üzerinden ulaşırlar. Veriler sis-data volume'unda tutulur.
 
 ## Başlangıç
 
@@ -24,3 +24,5 @@ Aşağıdaki sırayı izleyin. 00942 numarası zaten kayıtlıysa tüm örnekler
 - [Yetkili yayın adımları](Yayin-sureci)
 - [Doğrulanmış CI çalışması](https://github.com/ibrahimAcar20/System-Programing/actions/runs/49859891770)
 - [Kaynak sürümü](https://github.com/ibrahimAcar20/System-Programing/tree/e5f6841)
+
+[Haftalık ilerleme ve güncel geliştirme dalı](Haftalik-ilerleme)
